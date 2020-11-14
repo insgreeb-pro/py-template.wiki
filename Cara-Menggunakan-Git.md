@@ -34,5 +34,6 @@ git push origin main
 ```
 
 > **Catatan**:\
-> kata `main` merupakan nama branch.
-> Setelah oktober 2020, Github merubah default branch dari `master` menjadi `main`. 
+> 1. kata `main` merupakan nama branch.
+> Setelah oktober 2020, Github merubah default branch dari `master` menjadi `main`.
+> 2. Selain clone, perintah dijalankan di directory `py-template` di terminal. 
